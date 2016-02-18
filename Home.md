@@ -1,5 +1,5 @@
 ## Welcome to the Hello-world wiki!
 
-*hOI
+* hOI
 
 [Don't go in here](test)
